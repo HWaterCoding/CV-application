@@ -1,0 +1,3 @@
+export default function WorkSection(){
+    // Company name, position, job responsibilities, dates worked, etc...
+}

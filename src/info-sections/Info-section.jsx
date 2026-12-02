@@ -1,0 +1,3 @@
+export default function InfoSection(){
+    // full name, email, phone number, etc...
+}

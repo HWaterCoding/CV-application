@@ -1,0 +1,3 @@
+export default function Education(){
+    // school name, title of study, dates attended, etc...
+}
