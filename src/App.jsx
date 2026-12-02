@@ -1,6 +1,6 @@
-import WorkSection from "./info-sections/Work-section.jsx";
-import InfoSection from "./info-sections/Info-section.jsx";
-import EducationSection from "./info-sections/Education-section.jsx";
+import WorkSection from "./forms/WorkInfo.jsx";
+import InfoSection from "./forms/PersonalInfo.jsx";
+import EducationSection from "./forms/EducationInfo.jsx";
 
 export default function App(){
   
