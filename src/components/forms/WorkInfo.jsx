@@ -1,6 +1,4 @@
 export default function WorkInfo(){
-    // Company name, position, job responsibilities, dates worked, etc...
-
     function handleAddWork(){
         // Follow how education section works
     }

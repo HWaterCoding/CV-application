@@ -1,7 +1,4 @@
 export default function EducationEntry(){
-
-    // This will be the actual entry (form) that will get appended to the educationInfo section
-
     return (
         <div className="education-entry">
             <form>

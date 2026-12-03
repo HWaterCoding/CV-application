@@ -1,5 +1,4 @@
-export default function WorkEntry(){
-
+export default function WorkEntry({  }){
     return (
         <div className="work-entry">
             <form>
