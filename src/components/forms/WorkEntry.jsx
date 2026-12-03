@@ -1,26 +1,51 @@
-export default function WorkEntry({  }){
+export default function WorkEntry({ workExperience }){
     return (
         <div className="work-entry">
             <form>
                 <div>
-                    <label htmlFor="">Position:</label>
-                    <input type="text" />
+                    <label htmlFor="jobPosition">Position:</label>
+                    <input 
+                        type="text"
+                        id="jobPosition"
+                        value={""}
+                        onChange={""}
+                    />
                 </div>
                 <div>
-                    <label htmlFor="">Company Name:</label>
-                    <input type="text" />
+                    <label htmlFor="companyName">Company Name:</label>
+                    <input 
+                        type="text"
+                        id="companyName"
+                        value={""}
+                        onChange={""}
+                    />
                 </div>
                 <div>
-                    <label htmlFor="">Main Responsibilities:</label>
-                    <input type="text" />
+                    <label htmlFor="responsibilities">Main Responsibilities:</label>
+                    <input 
+                        type="text"
+                        id="responsibilities"
+                        value={""}
+                        onChange={""}
+                    />
                 </div>
                 <div>
-                    <label htmlFor="">Start Date:</label>
-                    <input type="date" />
+                    <label htmlFor="startDate">Start Date:</label>
+                    <input 
+                        type="date"
+                        id="startDate"
+                        value={""}
+                        onChange={""}
+                    />
                 </div>
                 <div>
-                    <label htmlFor="">End Date:</label>
-                    <input type="date" />
+                    <label htmlFor="endDate">End Date:</label>
+                    <input 
+                        type="date"
+                        id="endDate"
+                        value={""}
+                        onChange={""}
+                    />
                 </div>
 
                 <button type="button">Delete</button>
