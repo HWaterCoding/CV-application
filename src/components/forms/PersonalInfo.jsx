@@ -1,10 +1,9 @@
-export default function InfoSection(){
+export default function PersonalInfo(){
     // full name, email, phone number, etc...
     //state variables?
 
-
     return (
-        <>
+        <section className="personal-info">
             <h2>Personal Information</h2>
             <form>
                 <fieldset>
@@ -26,6 +25,6 @@ export default function InfoSection(){
                     </div>
                 </fieldset>
             </form>
-        </>
+        </section>
     )
 }

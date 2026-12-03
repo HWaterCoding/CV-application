@@ -1,3 +1,3 @@
 export default function AboutMe(){
-    // 
+    // create essay section for person to write about strengths, weaknesses, hobbies, etc...
 }
