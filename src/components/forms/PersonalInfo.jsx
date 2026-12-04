@@ -1,4 +1,4 @@
-export default function PersonalInfo({ personalInfo, onChange }){
+export default function PersonalInfo({ personalInfo, handlePersonalInfoChange }){
     return (
         <section className="personal-info">
             <h2>Personal Information</h2>
@@ -10,7 +10,9 @@ export default function PersonalInfo({ personalInfo, onChange }){
                             type="text" 
                             id="firstName"
                             value={personalInfo.firstName}
-                            // onChange={event}
+                            onChange={(event) =>
+                                handlePersonalInfoChange("firstName", event.target.value)
+                            }
                         />
                     </div>
                     <div>

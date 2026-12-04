@@ -3,14 +3,14 @@ import EducationInfo from "./forms/EducationInfo";
 import PersonalInfo from "./forms/PersonalInfo";
 import WorkInfo from "./forms/WorkInfo";
 
-export default function CVEditor({ personalInfo, educationInfo, workInfo, aboutMe }){
+export default function CVEditor({ personalInfo, educationInfo, workInfo, aboutMe, handlePersonalInfoChange, handleChangeEducation, handleDeleteEducation, handleChangeWork, handleDeleteWork, handleChangeAboutMe }){
     return (
         <div className="cv-editor">
             <div className="personal-info-section">
-                <PersonalInfo personalInfo={personalInfo}/>
+                <PersonalInfo personalInfo={personalInfo} handlePersonalInfoChange={handlePersonalInfoChange}/>
             </div>
             <div className="education-info-section">
-                <EducationInfo educationInfo={educationInfo}/>
+                <EducationInfo educationInfo={educationInfo} onChange={handleChangeEducation} onDelete={handleDeleteEducation}/>
             </div>
             <div className="work-info-section">
                 <WorkInfo workInfo={workInfo}/>

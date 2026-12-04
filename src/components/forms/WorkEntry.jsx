@@ -1,4 +1,4 @@
-export default function WorkEntry({ workExperience }){
+export default function WorkEntry({ workExperience, onChange, onDelete }){
     return (
         <div className="work-entry">
             <form>
@@ -7,8 +7,8 @@ export default function WorkEntry({ workExperience }){
                     <input 
                         type="text"
                         id="jobPosition"
-                        value={""}
-                        onChange={""}
+                        value={workExperience.position}
+                        onChange={onChange}
                     />
                 </div>
                 <div>
@@ -16,7 +16,7 @@ export default function WorkEntry({ workExperience }){
                     <input 
                         type="text"
                         id="companyName"
-                        value={""}
+                        value={workExperience.companyName}
                         onChange={""}
                     />
                 </div>
@@ -25,7 +25,7 @@ export default function WorkEntry({ workExperience }){
                     <input 
                         type="text"
                         id="responsibilities"
-                        value={""}
+                        value={workExperience.responsibilities}
                         onChange={""}
                     />
                 </div>
@@ -34,7 +34,7 @@ export default function WorkEntry({ workExperience }){
                     <input 
                         type="date"
                         id="startDate"
-                        value={""}
+                        value={workExperience.startDate}
                         onChange={""}
                     />
                 </div>
@@ -43,12 +43,17 @@ export default function WorkEntry({ workExperience }){
                     <input 
                         type="date"
                         id="endDate"
-                        value={""}
+                        value={workExperience.endDate}
                         onChange={""}
                     />
                 </div>
 
-                <button type="button">Delete</button>
+                <button 
+                    type="button"
+                    onClick={onDelete}    
+                >
+                    Delete
+                </button>
             </form>
         </div>
     )

@@ -1,6 +1,6 @@
 import WorkEntry from "./WorkEntry.jsx"
 
-export default function WorkInfo({ workInfo, handleAddWork }){
+export default function WorkInfo({ workInfo, handleAddWork, handleDeleteWork }){
     return (
         <>
             <h2>Work History</h2>
@@ -10,6 +10,8 @@ export default function WorkInfo({ workInfo, handleAddWork }){
                 {workInfo.map((info)=>
                     <WorkEntry 
                         workExperience={info}
+                        onChange={handleAddWork}
+                        onDelete={handleDeleteWork}
                     />
                 )}
             </div>

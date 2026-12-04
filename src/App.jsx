@@ -3,9 +3,7 @@ import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx"
 
 export default function App(){
-  // Create state variables for all inputs
-
-
+  // Personal Information Section
   const [personalInfo, setPersonalInfo] = useState({
     firstName: "Billy",
     lastName: "Bob",
@@ -14,31 +12,44 @@ export default function App(){
     address: "6767 Osmanthus Blvd"
   })
 
-  function handlePersonalInfoChange(){
-    setPersonalInfo();
+  function handlePersonalInfoChange(field, value){
+    setPersonalInfo((previousInfo) => ({
+      ...previousInfo,
+      [field]: value
+    }));
   }
 
 
+  // Education Experience Section
   const [educationInfo, setEducationInfo] = useState([]);
 
   function handleAddEducation(){
     setEducationInfo();
   }
 
+  function handleDeleteEducation(){
+    setEducationInfo();
+  }
+
   
+  // Work Experience Section
   const [workInfo, setWorkInfo] = useState([]);
 
   function handleAddWorkExperience(){
     setWorkInfo();
   }
+
+  function handleDeleteWorkExperience(){
+    setWorkInfo();
+  }
   
 
+  // About Me Section
   const [aboutMe, setAboutMe] = useState("");
 
-  function handleAboutMe(){
+  function handleAddAboutMe(){
     setAboutMe();
   }
-
 
 
  
@@ -49,15 +60,11 @@ export default function App(){
         educationInfo={educationInfo}
         workInfo={workInfo}
         aboutMe={aboutMe}
+        handlePersonalInfoChange={handlePersonalInfoChange}
+        onChangeEducation={handleAddEducation}
+        onDeleteEducation={handleDeleteEducation}
       />
-      {/* cvpreview component */}
+      <CVPreview />
     </>
   )
 }
-
-
-
-
-// To-Do:
-// Work first on how we're going to pass the workExperience into the WorkEntry component
-// Secondly, work on getting the onChange() listeners attached to the personalInfo section
