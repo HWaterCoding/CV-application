@@ -21,7 +21,9 @@ export default function PersonalInfo({ personalInfo, handlePersonalInfoChange })
                             type="text" 
                             id="lastName"
                             value={personalInfo.lastName}
-                            // onChange={event}
+                            onChange={(event) =>
+                                handlePersonalInfoChange("lastName", event.target.value)
+                            }
                         />
                     </div>
                     <div>
@@ -30,7 +32,9 @@ export default function PersonalInfo({ personalInfo, handlePersonalInfoChange })
                             type="tel" 
                             id="phoneNumber"
                             value={personalInfo.phoneNumber}
-                            // onChange={event}
+                            onChange={(event) =>
+                                handlePersonalInfoChange("phoneNumber", event.target.value)
+                            }
                         />
                     </div>
                     <div>
@@ -39,7 +43,9 @@ export default function PersonalInfo({ personalInfo, handlePersonalInfoChange })
                             type="email" 
                             id="email"
                             value={personalInfo.email}
-                            // onChange={event}
+                            onChange={(event) =>
+                                handlePersonalInfoChange("email", event.target.value)
+                            }
                         />
                     </div>
                     <div>
@@ -48,7 +54,9 @@ export default function PersonalInfo({ personalInfo, handlePersonalInfoChange })
                             type="text" 
                             id="address"
                             value={personalInfo.address}
-                            // onChange={event}
+                            onChange={(event) =>
+                                handlePersonalInfoChange("address", event.target.value)
+                            }
                         />
                     </div>
                 </fieldset>
