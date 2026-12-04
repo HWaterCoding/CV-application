@@ -45,10 +45,10 @@ export default function App(){
   
 
   // About Me Section
-  const [aboutMe, setAboutMe] = useState("");
+  const [aboutMe, setAboutMe] = useState("hello");
 
-  function handleAddAboutMe(){
-    setAboutMe();
+  function handleAboutMeChange(event){
+    setAboutMe(event.target.value);
   }
 
 
@@ -63,6 +63,9 @@ export default function App(){
         handlePersonalInfoChange={handlePersonalInfoChange}
         onChangeEducation={handleAddEducation}
         onDeleteEducation={handleDeleteEducation}
+        onChangeWork={handleAddWorkExperience}
+        onDeleteWork={handleDeleteWorkExperience}
+        handleAboutMeChange={handleAboutMeChange}
       />
       
       <CVPreview 
