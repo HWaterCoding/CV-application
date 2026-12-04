@@ -64,7 +64,13 @@ export default function App(){
         onChangeEducation={handleAddEducation}
         onDeleteEducation={handleDeleteEducation}
       />
-      <CVPreview />
+      
+      <CVPreview 
+        personalInfo={personalInfo}
+        educationInfo={educationInfo}
+        workInfo={workInfo}
+        aboutMe={aboutMe}
+      />
     </>
   )
 }
