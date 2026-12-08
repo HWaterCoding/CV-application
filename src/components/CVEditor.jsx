@@ -8,19 +8,19 @@ export default function CVEditor({
         educationInfo, 
         workInfo, 
         aboutMe, 
-        handlePersonalInfoChange, 
+        onPersonalInfoChange, 
         handleChangeEducation, 
         handleDeleteEducation, 
         handleChangeWork, 
         handleDeleteWork, 
-        handleAboutMeChange })
+        onAboutMeChange })
     {
     return (
         <div className="cv-editor">
             <div className="personal-info-section">
                 <PersonalInfo 
                     personalInfo={personalInfo} 
-                    handlePersonalInfoChange={handlePersonalInfoChange}
+                    onPersonalInfoChange={onPersonalInfoChange}
                 />
             </div>
             <div className="education-info-section">
@@ -40,7 +40,7 @@ export default function CVEditor({
             <div className="about-me-section">
                 <AboutMe 
                     aboutMe={aboutMe}
-                    handleAboutMeChange={handleAboutMeChange}
+                    onAboutMeChange={onAboutMeChange}
                 />
             </div>
         </div>

@@ -23,11 +23,15 @@ export default function App(){
   // Education Experience Section
   const [educationInfo, setEducationInfo] = useState([]);
 
-  function handleAddEducation(){
+  function handleChangeEducationInfo(){
     setEducationInfo();
   }
 
-  function handleDeleteEducation(){
+  function handleAddEducationInfo(){
+    setEducationInfo();
+  }
+
+  function handleDeleteEducationInfo(){
     setEducationInfo();
   }
 
@@ -35,11 +39,15 @@ export default function App(){
   // Work Experience Section
   const [workInfo, setWorkInfo] = useState([]);
 
-  function handleAddWorkExperience(){
+  function handleChangeWorkInfo(){
     setWorkInfo();
   }
 
-  function handleDeleteWorkExperience(){
+  function handleAddWorkInfo(){
+    setWorkInfo();
+  }
+
+  function handleDeleteWorkInfo(){
     setWorkInfo();
   }
   
@@ -47,8 +55,8 @@ export default function App(){
   // About Me Section
   const [aboutMe, setAboutMe] = useState("hello");
 
-  function handleAboutMeChange(event){
-    setAboutMe(event.target.value);
+  function handleAboutMeChange(value){
+    setAboutMe(value);
   }
 
 
@@ -61,18 +69,19 @@ export default function App(){
           Download PDF
         </button>
       </header>
+
       <div className="main-container">
         <CVEditor 
           personalInfo={personalInfo} 
           educationInfo={educationInfo}
           workInfo={workInfo}
           aboutMe={aboutMe}
-          handlePersonalInfoChange={handlePersonalInfoChange}
-          onChangeEducation={handleAddEducation}
-          onDeleteEducation={handleDeleteEducation}
-          onChangeWork={handleAddWorkExperience}
-          onDeleteWork={handleDeleteWorkExperience}
-          handleAboutMeChange={handleAboutMeChange}
+          onPersonalInfoChange={handlePersonalInfoChange}
+          onChangeEducation={handleAddEducationInfo}
+          onDeleteEducation={handleDeleteEducationInfo}
+          onChangeWork={handleAddWorkInfo}
+          onDeleteWork={handleDeleteWorkInfo}
+          onAboutMeChange={handleAboutMeChange}
         />
         
         <CVPreview 
@@ -82,6 +91,18 @@ export default function App(){
           aboutMe={aboutMe}
         />
       </div>
+      
+      <footer className="footer">
+        <h2>placeholder footer</h2>
+      </footer>
     </>
   )
 }
+
+
+// CSS to change:
+// change text-color of all inputs
+// style all forms/input areas the same as personal-info section
+// style the preview as if it were a print-preview type of section
+// use similar dark/glossy/glassy look from battle ship?
+// 

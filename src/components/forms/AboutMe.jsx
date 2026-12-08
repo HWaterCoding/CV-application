@@ -1,4 +1,4 @@
-export default function AboutMe({ aboutMe, handleAboutMeChange }){
+export default function AboutMe({ aboutMe, onAboutMeChange }){
     return (
         <section className="about-me">
             <h2>About Me</h2>
@@ -13,7 +13,7 @@ export default function AboutMe({ aboutMe, handleAboutMeChange }){
                 placeholder="Write about yourself here..."
                 value={aboutMe}
                 onChange={(event) =>
-                    handleAboutMeChange(event)
+                    onAboutMeChange(event.target.value)
                 }
             />
         </section>

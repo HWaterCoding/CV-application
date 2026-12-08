@@ -1,7 +1,4 @@
-export default function PersonalInfo({
-  personalInfo,
-  handlePersonalInfoChange,
-}) {
+export default function PersonalInfo({ personalInfo, onPersonalInfoChange }) {
   return (
     <section className="personal-info">
       <h2>Personal Information</h2>
@@ -12,7 +9,7 @@ export default function PersonalInfo({
           id="firstName"
           value={personalInfo.firstName}
           onChange={(event) =>
-            handlePersonalInfoChange("firstName", event.target.value)
+            onPersonalInfoChange("firstName", event.target.value)
           }
         />
       </div>
@@ -23,7 +20,7 @@ export default function PersonalInfo({
           id="lastName"
           value={personalInfo.lastName}
           onChange={(event) =>
-            handlePersonalInfoChange("lastName", event.target.value)
+            onPersonalInfoChange("lastName", event.target.value)
           }
         />
       </div>
@@ -34,7 +31,7 @@ export default function PersonalInfo({
           id="phoneNumber"
           value={personalInfo.phoneNumber}
           onChange={(event) =>
-            handlePersonalInfoChange("phoneNumber", event.target.value)
+            onPersonalInfoChange("phoneNumber", event.target.value)
           }
         />
       </div>
@@ -45,7 +42,7 @@ export default function PersonalInfo({
           id="email"
           value={personalInfo.email}
           onChange={(event) =>
-            handlePersonalInfoChange("email", event.target.value)
+            onPersonalInfoChange("email", event.target.value)
           }
         />
       </div>
@@ -56,7 +53,7 @@ export default function PersonalInfo({
           id="address"
           value={personalInfo.address}
           onChange={(event) =>
-            handlePersonalInfoChange("address", event.target.value)
+            onPersonalInfoChange("address", event.target.value)
           }
         />
       </div>
