@@ -55,25 +55,33 @@ export default function App(){
  
   return (
     <>
-      <CVEditor 
-        personalInfo={personalInfo} 
-        educationInfo={educationInfo}
-        workInfo={workInfo}
-        aboutMe={aboutMe}
-        handlePersonalInfoChange={handlePersonalInfoChange}
-        onChangeEducation={handleAddEducation}
-        onDeleteEducation={handleDeleteEducation}
-        onChangeWork={handleAddWorkExperience}
-        onDeleteWork={handleDeleteWorkExperience}
-        handleAboutMeChange={handleAboutMeChange}
-      />
-      
-      <CVPreview 
-        personalInfo={personalInfo}
-        educationInfo={educationInfo}
-        workInfo={workInfo}
-        aboutMe={aboutMe}
-      />
+      <header className="header">
+        <h1>CV Builder</h1>
+        <button>
+          Download PDF
+        </button>
+      </header>
+      <div className="main-container">
+        <CVEditor 
+          personalInfo={personalInfo} 
+          educationInfo={educationInfo}
+          workInfo={workInfo}
+          aboutMe={aboutMe}
+          handlePersonalInfoChange={handlePersonalInfoChange}
+          onChangeEducation={handleAddEducation}
+          onDeleteEducation={handleDeleteEducation}
+          onChangeWork={handleAddWorkExperience}
+          onDeleteWork={handleDeleteWorkExperience}
+          handleAboutMeChange={handleAboutMeChange}
+        />
+        
+        <CVPreview 
+          personalInfo={personalInfo}
+          educationInfo={educationInfo}
+          workInfo={workInfo}
+          aboutMe={aboutMe}
+        />
+      </div>
     </>
   )
 }
