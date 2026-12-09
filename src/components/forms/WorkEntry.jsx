@@ -1,4 +1,4 @@
-export default function WorkEntry({ workExperience, onChange, onDelete }){
+export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
     return (
         <div className="work-entry">
             <form>
@@ -7,8 +7,10 @@ export default function WorkEntry({ workExperience, onChange, onDelete }){
                     <input 
                         type="text"
                         id="jobPosition"
-                        value={workExperience.position}
-                        onChange={onChange}
+                        value={workInfo.position}
+                        onChange={(event) =>
+                            onChangeWorkInfo("position", event.target.value)
+                        }
                     />
                 </div>
                 <div>
@@ -16,8 +18,10 @@ export default function WorkEntry({ workExperience, onChange, onDelete }){
                     <input 
                         type="text"
                         id="companyName"
-                        value={workExperience.companyName}
-                        onChange={""}
+                        value={workInfo.companyName}
+                        onChange={(event) =>
+                            onChangeWorkInfo("companyName", event.target.value)
+                        }
                     />
                 </div>
                 <div>
@@ -25,8 +29,10 @@ export default function WorkEntry({ workExperience, onChange, onDelete }){
                     <input 
                         type="text"
                         id="responsibilities"
-                        value={workExperience.responsibilities}
-                        onChange={""}
+                        value={workInfo.responsibilities}
+                        onChange={(event) =>
+                            onChangeWorkInfo("responsibilities", event.target.value)
+                        }
                     />
                 </div>
                 <div>
@@ -34,8 +40,10 @@ export default function WorkEntry({ workExperience, onChange, onDelete }){
                     <input 
                         type="date"
                         id="startDate"
-                        value={workExperience.startDate}
-                        onChange={""}
+                        value={workInfo.startDate}
+                        onChange={(event) =>
+                            onChangeWorkInfo("startDate", event.target.value)
+                        }
                     />
                 </div>
                 <div>
@@ -43,8 +51,10 @@ export default function WorkEntry({ workExperience, onChange, onDelete }){
                     <input 
                         type="date"
                         id="endDate"
-                        value={workExperience.endDate}
-                        onChange={""}
+                        value={workInfo.endDate}
+                        onChange={(event) =>
+                            onChangeWorkInfo("endDate", event.target.value)
+                        }
                     />
                 </div>
 

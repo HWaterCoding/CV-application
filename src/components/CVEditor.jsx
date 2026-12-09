@@ -9,10 +9,12 @@ export default function CVEditor({
         workInfo, 
         aboutMe, 
         onPersonalInfoChange, 
-        handleChangeEducation, 
-        handleDeleteEducation, 
-        handleChangeWork, 
-        handleDeleteWork, 
+        onChangeEducation, 
+        onAddEducation,
+        onDeleteEducation, 
+        onChangeWork, 
+        onAddWork,
+        onDeleteWork, 
         onAboutMeChange })
     {
     return (
@@ -26,15 +28,17 @@ export default function CVEditor({
             <div className="education-info-section">
                 <EducationInfo 
                     educationInfo={educationInfo} 
-                    onChange={handleChangeEducation} 
-                    onDelete={handleDeleteEducation}
+                    onChangeEducation={onChangeEducation} 
+                    onAddEducation={onAddEducation}
+                    onDeleteEducation={onDeleteEducation}
                 />
             </div>
             <div className="work-info-section">
                 <WorkInfo 
                     workInfo={workInfo}
-                    onChange={handleChangeWork} 
-                    onDelete={handleDeleteWork}
+                    onChangeWork={onChangeWork} 
+                    onAddWork={onAddWork}
+                    onDeleteWork={onDeleteWork}
                 />
             </div>
             <div className="about-me-section">

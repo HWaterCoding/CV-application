@@ -1,17 +1,20 @@
 import WorkEntry from "./WorkEntry.jsx"
 
-export default function WorkInfo({ workInfo, handleAddWork, handleDeleteWork }){
+export default function WorkInfo({ workInfo, onChangeWork, onAddWork, onDeleteWork }){
     return (
         <section className="education-info">
             <h2>Work History</h2>
-            <button onClick={handleAddWork}>Add Work Experience</button>
+            
+            <button onClick={onAddWork}>Add Work Experience</button>
+
+            {/* Probably change this div to an <ol> */}
             <div className="work-entries">
-                {/* Map through workInfo array to create workEntry components */}
                 {workInfo.map((info)=>
                     <WorkEntry 
-                        workExperience={info}
-                        onChange={handleAddWork}
-                        onDelete={handleDeleteWork}
+                        key={info.id}
+                        workInfo={info}
+                        onChangeWork={onChangeWork}
+                        onDeleteWork={onDeleteWork}
                     />
                 )}
             </div>

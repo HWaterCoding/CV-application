@@ -1,4 +1,4 @@
-export default function CVPreview({ personalInfo, education, workExperience, aboutMe }){
+export default function CVPreview({ personalInfo, educationInfo, workInfo, aboutMe }){
     return (
         <article className="cv-preview">
             <div className="personal-info-preview">
