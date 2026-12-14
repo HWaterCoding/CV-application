@@ -148,7 +148,8 @@ h1, h2, h3, h4, h5, h6 {
 .dates-div{
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: space-evenly;
+  margin: 10px 0px;
 }
 
 .dates-div div{

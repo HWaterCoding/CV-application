@@ -6,6 +6,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                 <input 
                     type="text"
                     id="jobPosition"
+                    placeholder="Sales Associate"
                     value={workInfo.position}
                     onChange={(event) =>
                         onChangeWorkInfo("position", event.target.value)
@@ -17,6 +18,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                 <input 
                     type="text"
                     id="companyName"
+                    placeholder="Dunder Mifflin"
                     value={workInfo.companyName}
                     onChange={(event) =>
                         onChangeWorkInfo("companyName", event.target.value)
@@ -25,9 +27,10 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
             </div>
             <div className="entry-inputs">
                 <label htmlFor="responsibilities">Main Responsibilities:</label>
-                <input 
-                    type="text"
+                <textarea 
+                    rows="5"
                     id="responsibilities"
+                    placeholder="Selling paper, trolling Dwight, talking to Pam"
                     value={workInfo.responsibilities}
                     onChange={(event) =>
                         onChangeWorkInfo("responsibilities", event.target.value)

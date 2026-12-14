@@ -6,6 +6,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                 <input 
                     type="text"
                     id="programTitle"
+                    placeholder="Software Engineering"
                     value={educationInfo.programTitle}
                     onChange={(event) => 
                         onChangeEducation("programTitle", event.target.value)
@@ -17,6 +18,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                 <input 
                     type="text"
                     id="instituteName"
+                    placeholder="Real College"
                     value={educationInfo.instituteName}
                     onChange={(event) => 
                         onChangeEducation("instituteName", event.target.value)

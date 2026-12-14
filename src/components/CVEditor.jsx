@@ -7,14 +7,18 @@ export default function CVEditor({
         personalInfo, 
         educationInfo, 
         workInfo, 
-        aboutMe, 
+        aboutMe,
+
         onPersonalInfoChange, 
+
         onChangeEducation, 
         onAddEducation,
-        onDeleteEducation, 
+        onDeleteEducation,
+
         onChangeWork, 
         onAddWork,
-        onDeleteWork, 
+        onDeleteWork,
+        
         onAboutMeChange })
     {
     return (
