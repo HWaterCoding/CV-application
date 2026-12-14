@@ -1,60 +1,61 @@
 export default function EducationEntry( educationInfo, onChangeEducation, onDeleteEducation ){
     return (
         <div className="education-entry">
-            <form>
+            <div className="entry-inputs">
+                <label htmlFor="programTitle">Title of Program:</label>
+                <input 
+                    type="text"
+                    id="programTitle"
+                    value={educationInfo.programTitle}
+                    onChange={(event) => 
+                        onChangeEducation("programTitle", event.target.value)
+                    }
+                />
+            </div>
+            <div className="entry-inputs">
+                <label htmlFor="instituteName">Institute Name:</label>
+                <input 
+                    type="text"
+                    id="instituteName"
+                    value={educationInfo.instituteName}
+                    onChange={(event) => 
+                        onChangeEducation("instituteName", event.target.value)
+                    }
+                />
+            </div>
+            <div className="dates-div">
                 <div>
-                    <label htmlFor="programTitle">Title of Program:</label>
-                    <input 
-                        type="text"
-                        id="programTitle"
-                        value={educationInfo}
-                        onChange={(event) => 
-                            onChangeEducation("programTitle", event.target.value)
-                        }
-                    />
-                </div>
-                <div>
-                    <label htmlFor="instituteName">Institute Name:</label>
-                    <input 
-                        type="text"
-                        id="instituteName"
-                        value={educationInfo}
-                        onChange={(event) => 
-                            onChangeEducation("instituteName", event.target.value)
-                        }
-                    />
-                </div>
-                <div>
-                    <label htmlFor="enrollmentDate">Date of Enrollment</label>
+                    <label htmlFor="enrollmentDate">Date of Enrollment:</label>
                     <input 
                         type="date"
                         id="enrollmentDate"
-                        value={educationInfo}
+                        value={educationInfo.enrollmentDate}
                         onChange={(event) => 
                             onChangeEducation("enrollmentDate", event.target.value)
                         }
                     />
                 </div>
+
                 <div>
-                    <label htmlFor="graduationDate">Date of Graduation</label>
+                    <label htmlFor="graduationDate">Date of Graduation:</label>
                     <input 
                         type="date"
                         id="graduationDate"
-                        value={educationInfo}
+                        value={educationInfo.graduationDate}
                         onChange={(event) => 
                             onChangeEducation("graduationDate", event.target.value)
                         }
                     />
                 </div>
+            </div>
 
-                <button 
-                    type="button"
-                    onClick={onDeleteEducation}
-                >
-                    Delete
-                </button>
-
-            </form>
+            <button 
+                type="button"
+                onClick={(event) => onDeleteEducation(event.target.closest(".education-entry").id)}
+                className="delete-button" 
+            >
+                Delete
+            </button>
         </div>
     )
 }

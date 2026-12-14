@@ -1,7 +1,6 @@
 export default function PersonalInfo({ personalInfo, onPersonalInfoChange }) {
   return (
     <section className="personal-info">
-      <h2>Personal Information</h2>
       <div>
         <label htmlFor="firstName">First Name:</label>
         <input

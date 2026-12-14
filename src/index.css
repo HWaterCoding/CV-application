@@ -1,5 +1,13 @@
 :root{
     --section-background: rgb(38, 38, 46);
+    --section-border: rgb(134, 132, 132);
+    --input-color: rgb(46, 46, 46);
+    --input-border: rgb(214, 206, 206);
+    --primary-font-color: rgb(238, 236, 203);
+    --input-font-color: #fff;
+    /* Add two separate fonts here for editor/preview difference */
+    --editor-font: ;
+    --preview-font: ;
 }
 
 *, *::before, *::after {
@@ -36,58 +44,152 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
-body{
+.page-container{
     display: flex;
     flex-direction: column;
-    align-items: center;
-    height: 100vh;
-    background-color: rgb(24, 25, 31);
-    color: rgb(238, 236, 203);
+    /* align-items: center; */
+    height: 100%;
+    background-color: rgb(18, 19, 20);
 }
 
 .header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 10px 0px;
     max-width: 100%;
+    color: var(--primary-font-color);
 }
 
-.main-container {
+.main-section {
     display: flex;
     justify-content: center;
-    max-width: 100%;
+    align-self: center;
+    max-width: 1400px;
+    width: 90%;
     gap: 20px;
 }
 
 .cv-editor{
-    border: 2px solid red;
     display: flex;
     flex-direction: column;
+    flex: 1;
     gap: 45px;
+    color: var(--primary-font-color);
 }
 
 .cv-preview{
-    border: 2px solid green;
+    border: 30px solid rgb(65, 68, 65);
+    border-radius: 20px;
+    background-color: #fff;
+    flex: 1;
 }
 
-.personal-info{
-    background-color: var(--section-background);
-    border: 1px solid rgb(134, 132, 132);
-    border-radius: 15px;
-    padding: 10px;
+
+
+
+/* Shared styles amongst sections */
+
+.personal-info input,
+.education-entry input,
+.work-entry input {
+  background-color: var(--input-color);
+  border: 1px solid var(--input-border);
+  color: var(--input-font-color);
+  border-radius: 5px;
 }
 
-.personal-info div{
-    display: flex;
-    flex-direction: column;
-}
-
-.personal-info div label{
+.personal-info label,
+.education-entry label,
+.work-entry label {
     font-weight: bold;
 }
 
-.personal-info div input{
-    background-color: rgb(114, 121, 121);
-    border: 1px solid rgb(187, 28, 28);
-    border-radius: 5px;
+.personal-info,
+.education-entry,
+.work-entry {
+  background-color: var(--section-background);
+  border: 1px solid var(--section-border);
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.personal-info div {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-button{
+  background-color: rgb(6, 75, 121);
+  color: #fff;
+  border-radius: 5px;
+  padding: 5px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.delete-button{
+  border: none;
+  background-color: rgb(231, 27, 27);
+  cursor: pointer;
+}
+
+.delete-button:hover{
+  background-color: rgb(238, 103, 103);
+}
+
+
+
+.entry-inputs{
+  display: flex;
+  flex-direction: column;
+}
+
+.dates-div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.dates-div div{
+  display: flex;
+  gap: 10px;
+}
+
+
+
+
+
+/* Education Section */
+
+
+
+.education-entries,
+.work-entries{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.education-entry,
+.work-entry{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--section-background);
+  padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    color: rgb(238, 236, 203);
 }

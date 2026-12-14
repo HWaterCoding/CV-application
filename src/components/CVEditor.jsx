@@ -20,12 +20,14 @@ export default function CVEditor({
     return (
         <div className="cv-editor">
             <div className="personal-info-section">
+                <h2>Personal Information</h2>
                 <PersonalInfo 
                     personalInfo={personalInfo} 
                     onPersonalInfoChange={onPersonalInfoChange}
                 />
             </div>
             <div className="education-info-section">
+                <h2>Education</h2>
                 <EducationInfo 
                     educationInfo={educationInfo} 
                     onChangeEducation={onChangeEducation} 
@@ -34,6 +36,7 @@ export default function CVEditor({
                 />
             </div>
             <div className="work-info-section">
+                <h2>Work Experience</h2>
                 <WorkInfo 
                     workInfo={workInfo}
                     onChangeWork={onChangeWork} 

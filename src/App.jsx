@@ -3,13 +3,14 @@ import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx"
 
 export default function App(){
-  // Personal Information Section
+
+  // PERSONAL INFORMATION SECTION
   const [personalInfo, setPersonalInfo] = useState({
     firstName: "",
-    lastName: "Bob",
-    phoneNumber: "676-767-6767",
-    email: "BillyBob67@aol.com",
-    address: "6767 Osmanthus Blvd"
+    lastName: "",
+    phoneNumber: "",
+    email: "",
+    address: ""
   })
 
   function handlePersonalInfoChange(field, value){
@@ -20,11 +21,18 @@ export default function App(){
   }
 
 
-  // Education Experience Section
+
+
+
+  // EDUCATION EXPERIENCE SECTION
   const [educationInfo, setEducationInfo] = useState([]);
 
   function handleChangeEducationInfo(field, input){
-    setEducationInfo();
+    setEducationInfo((previousInfo) => 
+      [...previousInfo, 
+        // object.field = value
+      ]
+    );
   }
 
   // Create a new object for educationInfo and add it to state
@@ -50,13 +58,23 @@ export default function App(){
   }
 
   
-  // Work Experience Section
+
+
+
+
+
+  // WORK EXPERIENCE SECTION
   const [workInfo, setWorkInfo] = useState([]);
 
   function handleChangeWorkInfo(field, value){
-    setWorkInfo((previousInfo) => ({
-      ...previousInfo,
-    }));
+
+    //find the store the correct object via the attached ID
+
+    setWorkInfo((previousInfo) => 
+      [...previousInfo, 
+        // object.field = value
+      ]
+    );
   }
 
   // Create a new object for workInfo and add it to state
@@ -83,7 +101,11 @@ export default function App(){
   }
   
 
-  // About Me Section
+
+
+
+
+  // ABOUT ME SECTION
   const [aboutMe, setAboutMe] = useState("");
 
   function handleAboutMeChange(value){
@@ -91,9 +113,12 @@ export default function App(){
   }
 
 
+
+
+
  
   return (
-    <>
+    <div className="page-container">
       <header className="header">
         <h1>CV Builder</h1>
         {/* add onClick listener to initiate PDF file download */}
@@ -102,7 +127,7 @@ export default function App(){
         </button>
       </header>
 
-      <div className="main-container">
+      <div className="main-section">
         <CVEditor 
           personalInfo={personalInfo} 
           educationInfo={educationInfo}
@@ -133,9 +158,16 @@ export default function App(){
       <footer className="footer">
         <h2>placeholder footer</h2>
       </footer>
-    </>
+    </div>
   )
 }
+
+
+// JSX to change:
+// Need to correctly pass the ID of the object to delete in onDeleteEducation/onDeleteWork
+// Write the handleChangeEducationInfo() function 
+// Pass through the corresponding object ID so we can update the correct object in the array?
+// Do the same for handleChangeWorkInfo()
 
 
 // CSS to change:

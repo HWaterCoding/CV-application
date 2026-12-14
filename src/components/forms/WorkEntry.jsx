@@ -1,40 +1,40 @@
 export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
     return (
         <div className="work-entry">
-            <form>
-                <div>
-                    <label htmlFor="jobPosition">Position:</label>
-                    <input 
-                        type="text"
-                        id="jobPosition"
-                        value={workInfo.position}
-                        onChange={(event) =>
-                            onChangeWorkInfo("position", event.target.value)
-                        }
-                    />
-                </div>
-                <div>
-                    <label htmlFor="companyName">Company Name:</label>
-                    <input 
-                        type="text"
-                        id="companyName"
-                        value={workInfo.companyName}
-                        onChange={(event) =>
-                            onChangeWorkInfo("companyName", event.target.value)
-                        }
-                    />
-                </div>
-                <div>
-                    <label htmlFor="responsibilities">Main Responsibilities:</label>
-                    <input 
-                        type="text"
-                        id="responsibilities"
-                        value={workInfo.responsibilities}
-                        onChange={(event) =>
-                            onChangeWorkInfo("responsibilities", event.target.value)
-                        }
-                    />
-                </div>
+            <div className="entry-inputs">
+                <label htmlFor="jobPosition">Position:</label>
+                <input 
+                    type="text"
+                    id="jobPosition"
+                    value={workInfo.position}
+                    onChange={(event) =>
+                        onChangeWorkInfo("position", event.target.value)
+                    }
+                />
+            </div>
+            <div className="entry-inputs">
+                <label htmlFor="companyName">Company Name:</label>
+                <input 
+                    type="text"
+                    id="companyName"
+                    value={workInfo.companyName}
+                    onChange={(event) =>
+                        onChangeWorkInfo("companyName", event.target.value)
+                    }
+                />
+            </div>
+            <div className="entry-inputs">
+                <label htmlFor="responsibilities">Main Responsibilities:</label>
+                <input 
+                    type="text"
+                    id="responsibilities"
+                    value={workInfo.responsibilities}
+                    onChange={(event) =>
+                        onChangeWorkInfo("responsibilities", event.target.value)
+                    }
+                />
+            </div>
+            <div className="dates-div">
                 <div>
                     <label htmlFor="startDate">Start Date:</label>
                     <input 
@@ -46,6 +46,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                         }
                     />
                 </div>
+
                 <div>
                     <label htmlFor="endDate">End Date:</label>
                     <input 
@@ -57,14 +58,15 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                         }
                     />
                 </div>
+            </div>
 
-                <button 
-                    type="button"
-                    onClick={onDelete}    
-                >
-                    Delete
-                </button>
-            </form>
+            <button 
+                type="button"
+                onClick={onDelete}
+                className="delete-button" 
+            >
+                Delete
+            </button>
         </div>
     )
 }
