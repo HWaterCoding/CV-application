@@ -27,6 +27,7 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
             </div>
             <div className="entry-inputs">
                 <label htmlFor={`responsibilities-${workInfo.id}`}>Main Responsibilities:</label>
+                <p>(Write each responsibility/duty on a new line)</p>
                 <textarea 
                     rows="5"
                     id={`responsibilities-${workInfo.id}`}

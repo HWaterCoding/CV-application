@@ -39,11 +39,14 @@ export default function CVPreview({ personalInfo, educationInfo, workInfo, about
                             <p>{info.position}, <b>{info.companyName}</b></p>
                             <p>{info.startDate} - {info.endDate}</p>
                         </div>
-                        {/* <ul className="responsibilities-list">
-                            {info.responsibilities.map(responsibility =>
-                                <li>{responsibility}</li>
+                        
+                        <ul className="responsibilities-list">
+                            {info.responsibilities.split("\n").map((responsibility, index) =>
+                                <li key={index}>
+                                    {responsibility}
+                                </li>
                             )}
-                        </ul> */}
+                        </ul>
                     </div>
                 )}
             </div>
