@@ -1,4 +1,4 @@
-export default function EducationEntry( educationInfo, onChangeEducation, onDeleteEducation ){
+export default function EducationEntry({ id, educationInfo, onChangeEducation, onDeleteEducation }){
     return (
         <div className="education-entry">
             <div className="entry-inputs">
@@ -9,7 +9,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                     placeholder="Software Engineering"
                     value={educationInfo.programTitle}
                     onChange={(event) => 
-                        onChangeEducation("programTitle", event.target.value)
+                        onChangeEducation("programTitle", event.target.value, id)
                     }
                 />
             </div>
@@ -21,7 +21,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                     placeholder="Real College"
                     value={educationInfo.instituteName}
                     onChange={(event) => 
-                        onChangeEducation("instituteName", event.target.value)
+                        onChangeEducation("instituteName", event.target.value, id)
                     }
                 />
             </div>
@@ -33,7 +33,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                         id="enrollmentDate"
                         value={educationInfo.enrollmentDate}
                         onChange={(event) => 
-                            onChangeEducation("enrollmentDate", event.target.value)
+                            onChangeEducation("enrollmentDate", event.target.value, id)
                         }
                     />
                 </div>
@@ -45,7 +45,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
                         id="graduationDate"
                         value={educationInfo.graduationDate}
                         onChange={(event) => 
-                            onChangeEducation("graduationDate", event.target.value)
+                            onChangeEducation("graduationDate", event.target.value, id)
                         }
                     />
                 </div>
@@ -53,7 +53,7 @@ export default function EducationEntry( educationInfo, onChangeEducation, onDele
 
             <button 
                 type="button"
-                onClick={(event) => onDeleteEducation(event.target.closest(".education-entry").id)}
+                onClick={() => onDeleteEducation(id)}
                 className="delete-button" 
             >
                 Delete

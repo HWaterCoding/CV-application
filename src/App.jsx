@@ -27,12 +27,19 @@ export default function App(){
   // EDUCATION EXPERIENCE SECTION
   const [educationInfo, setEducationInfo] = useState([]);
 
-  function handleChangeEducationInfo(field, input){
-    setEducationInfo((previousInfo) => 
-      [...previousInfo, 
-        // object.field = value
-      ]
-    );
+  function handleChangeEducationInfo(field, value, id){
+   
+    // const objToChange = educationInfo.find(entry =>
+    //   entry.id === id
+    // )
+
+    // setEducationInfo((previousInfo) => 
+    //   [
+    //     ...previousInfo, 
+    //     ...objToChange,
+    //     [field] = value
+    //   ]
+    // );
   }
 
   // Create a new object for educationInfo and add it to state
@@ -68,7 +75,7 @@ export default function App(){
 
   function handleChangeWorkInfo(field, value){
 
-    //find the store the correct object via the attached ID
+    //find and store the correct object via the attached ID
 
     setWorkInfo((previousInfo) => 
       [...previousInfo, 

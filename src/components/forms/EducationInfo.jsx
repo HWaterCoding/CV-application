@@ -11,10 +11,10 @@ export default function EducationInfo({ educationInfo, onChangeEducation, onAddE
             </button>
 
             <div className="education-entries">
-                {/* map through "educationInfo" array here and create EducationEntry components */}
                 {educationInfo.map((info)=>
                     <EducationEntry 
                         key={info.id}
+                        id={info.id}
                         educationInfo={info}
                         onChangeEducation={onChangeEducation}
                         onDeleteEducation={onDeleteEducation}

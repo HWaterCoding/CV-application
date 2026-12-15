@@ -1,4 +1,4 @@
-export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
+export default function WorkEntry({ workInfo, onChangeWork, onDelete }){
     return (
         <div className="work-entry">
             <div className="entry-inputs">
@@ -9,7 +9,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                     placeholder="Sales Associate"
                     value={workInfo.position}
                     onChange={(event) =>
-                        onChangeWorkInfo("position", event.target.value)
+                        onChangeWork("position", event.target.value)
                     }
                 />
             </div>
@@ -21,7 +21,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                     placeholder="Dunder Mifflin"
                     value={workInfo.companyName}
                     onChange={(event) =>
-                        onChangeWorkInfo("companyName", event.target.value)
+                        onChangeWork("companyName", event.target.value)
                     }
                 />
             </div>
@@ -33,7 +33,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                     placeholder="Selling paper, trolling Dwight, talking to Pam"
                     value={workInfo.responsibilities}
                     onChange={(event) =>
-                        onChangeWorkInfo("responsibilities", event.target.value)
+                        onChangeWork("responsibilities", event.target.value)
                     }
                 />
             </div>
@@ -45,7 +45,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                         id="startDate"
                         value={workInfo.startDate}
                         onChange={(event) =>
-                            onChangeWorkInfo("startDate", event.target.value)
+                            onChangeWork("startDate", event.target.value)
                         }
                     />
                 </div>
@@ -57,7 +57,7 @@ export default function WorkEntry({ workInfo, onChangeWorkInfo, onDelete }){
                         id="endDate"
                         value={workInfo.endDate}
                         onChange={(event) =>
-                            onChangeWorkInfo("endDate", event.target.value)
+                            onChangeWork("endDate", event.target.value)
                         }
                     />
                 </div>
