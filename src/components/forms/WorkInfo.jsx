@@ -15,7 +15,6 @@ export default function WorkInfo({ workInfo, onChangeWork, onAddWork, onDeleteWo
                 {workInfo.map((info)=>
                     <WorkEntry 
                         key={info.id}
-                        id={info.id}
                         workInfo={info}
                         onChangeWork={onChangeWork}
                         onDeleteWork={onDeleteWork}

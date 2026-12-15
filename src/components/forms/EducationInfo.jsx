@@ -14,7 +14,6 @@ export default function EducationInfo({ educationInfo, onChangeEducation, onAddE
                 {educationInfo.map((info)=>
                     <EducationEntry 
                         key={info.id}
-                        id={info.id}
                         educationInfo={info}
                         onChangeEducation={onChangeEducation}
                         onDeleteEducation={onDeleteEducation}
