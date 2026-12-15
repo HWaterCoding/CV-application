@@ -1,24 +1,37 @@
 export default function CVPreview({ personalInfo, educationInfo, workInfo, aboutMe }){
     return (
         <article className="cv-preview">
-            <div className="personal-info-preview">
+            <div className="cv-header">
                 <h1>{personalInfo.firstName} {personalInfo.lastName}</h1>
-                <p>{personalInfo.phoneNumber}</p>
-                <p>{personalInfo.email}</p>
-                <p>{personalInfo.address}</p>
-            </div>
-
-            <div className="education-preview">
-                <h1>Education History</h1>
-            </div>
-
-            <div className="work-preview">
-                <h1>Work Experience</h1>
+                <div className="personal-info-list">
+                    <p>{personalInfo.address}</p>
+                    <p>{personalInfo.phoneNumber}</p>
+                    <p>{personalInfo.email}</p>
+                </div>
             </div>
 
             <div className="about-me-preview">
-                <h1>About Me</h1>
+                <h4>About Me</h4>
+                <hr className="line-break"></hr>
                 <p>{aboutMe}</p>
+            </div>
+
+            <div className="education-preview">
+                <h4>Education</h4>
+                <hr className="line-break"></hr>
+                {educationInfo.map(info =>
+                    <div>
+                        <p>{info.programTitle}</p>
+                        <p>{info.instituteName}</p>
+                        <p>{info.enrollmentDate}</p>
+                        <p>{info.graduationDate}</p>
+                    </div>
+                )}
+            </div>
+
+            <div className="work-preview">
+                <h4>Work Experience</h4>
+                <hr className="line-break"></hr>
             </div>
         </article>
     )

@@ -30,6 +30,12 @@ export default function CVEditor({
                     onPersonalInfoChange={onPersonalInfoChange}
                 />
             </div>
+            <div className="about-me-section">
+                <AboutMe 
+                    aboutMe={aboutMe}
+                    onAboutMeChange={onAboutMeChange}
+                />
+            </div>
             <div className="education-info-section">
                 <h2>Education</h2>
                 <EducationInfo 
@@ -46,12 +52,6 @@ export default function CVEditor({
                     onChangeWork={onChangeWork} 
                     onAddWork={onAddWork}
                     onDeleteWork={onDeleteWork}
-                />
-            </div>
-            <div className="about-me-section">
-                <AboutMe 
-                    aboutMe={aboutMe}
-                    onAboutMeChange={onAboutMeChange}
                 />
             </div>
         </div>

@@ -44,10 +44,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
+/* Main Page Sections */
+
 .page-container{
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    height: 100%;
     background-color: rgb(18, 19, 20);
 }
 
@@ -70,23 +72,18 @@ h1, h2, h3, h4, h5, h6 {
     flex: 1;
 }
 
+
+/* CV Editor */
+
 .cv-editor{
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     flex: 1;
     gap: 45px;
     color: var(--primary-font-color);
-}
-
-.cv-preview{
-    border: 30px solid rgb(65, 68, 65);
-    border-radius: 20px;
-    background-color: #fff;
     flex: 1;
 }
-
-
-
 
 /* Shared styles amongst sections */
 
@@ -194,9 +191,52 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
+/* CV Preview */
+
+.cv-preview{
+    border: 30px solid rgb(65, 68, 65);
+    border-radius: 20px;
+    background-color: #fff;
+    flex: 1;
+    padding: 20px;
+}
+
+.cv-header{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 30px;
+}
+
+.cv-header{
+  font-size: 1.1rem;
+}
+
+.personal-info-list{
+  text-align: right;
+}
 
 
+
+.about-me-preview{
+
+}
+
+.line-break{
+  border: none;
+  height: 2px;
+  background-color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin-bottom: 4px;
+}
+
+
+
+
+
+/* Footer */
 
 .footer{
+    margin-top: 150px;
+    text-align: center;
     color: rgb(238, 236, 203);
 }

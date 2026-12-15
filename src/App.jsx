@@ -160,16 +160,14 @@ export default function App(){
 }
 
 
-// JSX to change:
-// Need to correctly pass the ID of the object to delete in onDeleteEducation/onDeleteWork
-// Write the handleChangeEducationInfo() function 
-// Pass through the corresponding object ID so we can update the correct object in the array?
-// Do the same for handleChangeWorkInfo()
+
+// Things to do:
+
+// use similar dark/glossy/glassy look from battle ship (reference Battleship Project)
+// Add layout for work experience and education sections in preview
+// Make the preview a strict size and make it sticky so it stays as you scroll the length of the editor
 
 
-// CSS to change:
-// change text-color of all inputs
-// style all forms/input areas the same as personal-info section
-// style the preview as if it were a print-preview type of section
-// use similar dark/glossy/glassy look from battle ship?
+// Extra fun:
+// Look into how to make the Download PDF button work so someone can save a copy of their CV
 // 
