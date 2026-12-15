@@ -2,10 +2,10 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
     return (
         <div className="work-entry">
             <div className="entry-inputs">
-                <label htmlFor="jobPosition">Position:</label>
+                <label htmlFor={`jobPosition-${workInfo.id}`}>Position:</label>
                 <input 
                     type="text"
-                    id="jobPosition"
+                    id={`jobPosition-${workInfo.id}`}
                     placeholder="Sales Associate"
                     value={workInfo.position}
                     onChange={(event) =>
@@ -14,10 +14,10 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
                 />
             </div>
             <div className="entry-inputs">
-                <label htmlFor="companyName">Company Name:</label>
+                <label htmlFor={`companyName-${workInfo.id}`}>Company Name:</label>
                 <input 
                     type="text"
-                    id="companyName"
+                    id={`companyName-${workInfo.id}`}
                     placeholder="Dunder Mifflin"
                     value={workInfo.companyName}
                     onChange={(event) =>
@@ -26,10 +26,10 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
                 />
             </div>
             <div className="entry-inputs">
-                <label htmlFor="responsibilities">Main Responsibilities:</label>
+                <label htmlFor={`responsibilities-${workInfo.id}`}>Main Responsibilities:</label>
                 <textarea 
                     rows="5"
-                    id="responsibilities"
+                    id={`responsibilities-${workInfo.id}`}
                     placeholder="Selling paper, trolling Dwight, talking to Pam"
                     value={workInfo.responsibilities}
                     onChange={(event) =>
@@ -39,10 +39,10 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
             </div>
             <div className="dates-div">
                 <div>
-                    <label htmlFor="startDate">Start Date:</label>
+                    <label htmlFor={`startDate-${workInfo.id}`}>Start Date:</label>
                     <input 
                         type="date"
-                        id="startDate"
+                        id={`startDate-${workInfo.id}`}
                         value={workInfo.startDate}
                         onChange={(event) =>
                             onChangeWork("startDate", event.target.value, workInfo.id)
@@ -51,10 +51,10 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
                 </div>
 
                 <div>
-                    <label htmlFor="endDate">End Date:</label>
+                    <label htmlFor={`endDate-${workInfo.id}`}>End Date:</label>
                     <input 
                         type="date"
-                        id="endDate"
+                        id={`endDate-${workInfo.id}`}
                         value={workInfo.endDate}
                         onChange={(event) =>
                             onChangeWork("endDate", event.target.value, workInfo.id)

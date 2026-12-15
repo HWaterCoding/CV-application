@@ -2,10 +2,10 @@ export default function EducationEntry({ educationInfo, onChangeEducation, onDel
     return (
         <div className="education-entry">
             <div className="entry-inputs">
-                <label htmlFor="programTitle">Title of Program:</label>
+                <label htmlFor={`programTitle-${educationInfo.id}`}>Title of Program:</label>
                 <input 
                     type="text"
-                    id="programTitle"
+                    id={`programTitle-${educationInfo.id}`}
                     placeholder="Software Engineering"
                     value={educationInfo.programTitle}
                     onChange={(event) => 
@@ -14,10 +14,10 @@ export default function EducationEntry({ educationInfo, onChangeEducation, onDel
                 />
             </div>
             <div className="entry-inputs">
-                <label htmlFor="instituteName">Institute Name:</label>
+                <label htmlFor={`instituteName-${educationInfo.id}`}>Institute Name:</label>
                 <input 
                     type="text"
-                    id="instituteName"
+                    id={`instituteName-${educationInfo.id}`}
                     placeholder="Real College"
                     value={educationInfo.instituteName}
                     onChange={(event) => 
@@ -27,10 +27,10 @@ export default function EducationEntry({ educationInfo, onChangeEducation, onDel
             </div>
             <div className="dates-div">
                 <div>
-                    <label htmlFor="enrollmentDate">Date of Enrollment:</label>
+                    <label htmlFor={`enrollmentDate-${educationInfo.id}`}>Date of Enrollment:</label>
                     <input 
                         type="date"
-                        id="enrollmentDate"
+                        id={`enrollmentDate-${educationInfo.id}`}
                         value={educationInfo.enrollmentDate}
                         onChange={(event) => 
                             onChangeEducation("enrollmentDate", event.target.value, educationInfo.id)
@@ -39,10 +39,10 @@ export default function EducationEntry({ educationInfo, onChangeEducation, onDel
                 </div>
 
                 <div>
-                    <label htmlFor="graduationDate">Date of Graduation:</label>
+                    <label htmlFor={`graduationDate-${educationInfo.id}`}>Date of Graduation:</label>
                     <input 
                         type="date"
-                        id="graduationDate"
+                        id={`graduationDate-${educationInfo.id}`}
                         value={educationInfo.graduationDate}
                         onChange={(event) => 
                             onChangeEducation("graduationDate", event.target.value, educationInfo.id)
