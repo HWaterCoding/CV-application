@@ -52,9 +52,9 @@ export default function EducationEntry({ id, educationInfo, onChangeEducation, o
             </div>
 
             <button 
+                className="delete-button" 
                 type="button"
                 onClick={() => onDeleteEducation(id)}
-                className="delete-button" 
             >
                 Delete
             </button>

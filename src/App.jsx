@@ -28,18 +28,11 @@ export default function App(){
   const [educationInfo, setEducationInfo] = useState([]);
 
   function handleChangeEducationInfo(field, value, id){
-   
-    // const objToChange = educationInfo.find(entry =>
-    //   entry.id === id
-    // )
-
-    // setEducationInfo((previousInfo) => 
-    //   [
-    //     ...previousInfo, 
-    //     ...objToChange,
-    //     [field] = value
-    //   ]
-    // );
+    setEducationInfo((previousInfo) => 
+      previousInfo.map(entry => 
+        entry.id === id ? {...entry, [field]: value} : entry
+      )
+    );
   }
 
   // Create a new object for educationInfo and add it to state
