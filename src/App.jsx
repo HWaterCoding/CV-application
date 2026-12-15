@@ -66,14 +66,11 @@ export default function App(){
   // WORK EXPERIENCE SECTION
   const [workInfo, setWorkInfo] = useState([]);
 
-  function handleChangeWorkInfo(field, value){
-
-    //find and store the correct object via the attached ID
-
+  function handleChangeWorkInfo(field, value, id){
     setWorkInfo((previousInfo) => 
-      [...previousInfo, 
-        // object.field = value
-      ]
+      previousInfo.map(entry => 
+        entry.id === id ? {...entry, [field]: value} : entry
+      )
     );
   }
 
