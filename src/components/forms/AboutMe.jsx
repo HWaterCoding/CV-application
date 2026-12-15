@@ -8,8 +8,7 @@ export default function AboutMe({ aboutMe, onAboutMeChange }){
             <textarea 
                 name="about-me" 
                 id="aboutMe" 
-                rows="15" 
-                cols="75"
+                rows="10" 
                 placeholder="Write about yourself here..."
                 value={aboutMe}
                 onChange={(event) =>
