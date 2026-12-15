@@ -20,11 +20,12 @@ export default function CVPreview({ personalInfo, educationInfo, workInfo, about
                 <h4>Education</h4>
                 <hr className="line-break"></hr>
                 {educationInfo.map(info =>
-                    <div>
-                        <p>{info.programTitle}</p>
-                        <p>{info.instituteName}</p>
-                        <p>{info.enrollmentDate}</p>
-                        <p>{info.graduationDate}</p>
+                    <div className="entry">
+                        <div className="entry-row">
+                            <p>{info.programTitle}</p>
+                            <p>{info.enrollmentDate} - {info.graduationDate}</p>
+                        </div>
+                        <p><b>{info.instituteName}</b></p>
                     </div>
                 )}
             </div>
@@ -32,6 +33,19 @@ export default function CVPreview({ personalInfo, educationInfo, workInfo, about
             <div className="work-preview">
                 <h4>Work Experience</h4>
                 <hr className="line-break"></hr>
+                {workInfo.map(info =>
+                    <div className="entry">
+                        <div className="entry-row">
+                            <p>{info.position}, <b>{info.companyName}</b></p>
+                            <p>{info.startDate} - {info.endDate}</p>
+                        </div>
+                        {/* <ul className="responsibilities-list">
+                            {info.responsibilities.map(responsibility =>
+                                <li>{responsibility}</li>
+                            )}
+                        </ul> */}
+                    </div>
+                )}
             </div>
         </article>
     )

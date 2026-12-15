@@ -156,12 +156,7 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
-
-
 /* Education Section */
-
-
-
 .education-entries,
 .work-entries{
   display: flex;
@@ -181,7 +176,6 @@ h1, h2, h3, h4, h5, h6 {
 
 
 /* About Me Section */
-
 .about-me{
   display: flex;
   flex-direction: column;
@@ -194,13 +188,14 @@ h1, h2, h3, h4, h5, h6 {
 /* CV Preview */
 
 .cv-preview{
-    border: 30px solid rgb(65, 68, 65);
-    border-radius: 20px;
-    background-color: #fff;
-    flex: 1;
-    padding: 20px;
+  border: 30px solid rgb(65, 68, 65);
+  border-radius: 20px;
+  background-color: #fff;
+  flex: 1;
+  padding: 20px;
 }
 
+/* Personal Info Section */
 .cv-header{
   display: flex;
   justify-content: space-between;
@@ -216,9 +211,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
-
+/* About Me Section */
 .about-me-preview{
-
+  margin-bottom: 18px;
 }
 
 .line-break{
@@ -230,6 +225,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 
+/* Resume Sections (Education/Work) */
+.education-preview{
+
+}
+
+.work-preview{
+  
+}
+
+.entry{
+  margin-bottom: 18px;
+} 
+
+.entry-row{
+  display: flex;
+  justify-content: space-between;
+}
 
 
 
