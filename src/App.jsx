@@ -1,6 +1,7 @@
-import { useState, useRef } from "react"
+import { useState, useRef } from "react";
+import html2pdf from "html2pdf.js";
 import CVEditor from "./components/CVEditor.jsx";
-import CVPreview from "./components/CVPreview.jsx"
+import CVPreview from "./components/CVPreview.jsx";
 
 export default function App(){
 
@@ -19,8 +20,6 @@ export default function App(){
       [field]: value
     }));
   }
-
-
 
 
 
@@ -56,10 +55,6 @@ export default function App(){
       previousInfo.filter(entry => entry.id !== id)
     );
   }
-
-  
-
-
 
 
 
@@ -99,9 +94,6 @@ export default function App(){
   
 
 
-
-
-
   // ABOUT ME SECTION
   const [aboutMe, setAboutMe] = useState("");
 
@@ -110,7 +102,36 @@ export default function App(){
   }
 
 
+  // Downloadable PDF file
+  const cvRef = useRef(null);
 
+  function handleDownloadPDF() {
+    const element = cvRef.current;
+
+    if (!element) return;
+
+    const options = {
+        margin: 10,
+        filename: "my-cv.pdf",
+        image: {
+            type: "jpeg",
+            quality: 0.98
+        },
+        html2canvas: {
+            scale: 2
+        },
+        jsPDF: {
+            unit: "mm",
+            format: "letter",
+            orientation: "portrait"
+        }
+    };
+
+    html2pdf()
+        .set(options)
+        .from(element)
+        .save();
+  }
 
 
  
@@ -118,8 +139,10 @@ export default function App(){
     <div className="page-container">
       <header className="header">
         <h1>CV Builder</h1>
-        {/* add onClick listener to initiate PDF file download */}
-        <button>
+        <button
+          type="button"
+          onClick={handleDownloadPDF}
+        >
           Download PDF
         </button>
       </header>
@@ -144,7 +167,8 @@ export default function App(){
           onAboutMeChange={handleAboutMeChange}
         />
         
-        <CVPreview 
+        <CVPreview
+          cvRef={cvRef}
           personalInfo={personalInfo}
           educationInfo={educationInfo}
           workInfo={workInfo}
