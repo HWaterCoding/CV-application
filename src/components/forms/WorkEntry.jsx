@@ -31,7 +31,7 @@ export default function WorkEntry({ workInfo, onChangeWork, onDeleteWork }){
                 <textarea 
                     rows="5"
                     id={`responsibilities-${workInfo.id}`}
-                    placeholder="Selling paper, trolling Dwight, talking to Pam"
+                    placeholder={"Selling paper\nTrolling Dwight\nTalking to Pam"}
                     value={workInfo.responsibilities}
                     onChange={(event) =>
                         onChangeWork("responsibilities", event.target.value, workInfo.id)

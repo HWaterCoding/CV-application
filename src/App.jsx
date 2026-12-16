@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState, useRef } from "react"
 import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx"
 
@@ -163,8 +163,6 @@ export default function App(){
 
 // Things to do:
 
-// use similar dark/glossy/glassy look from battle ship (reference Battleship Project)
-// Add layout for work experience and education sections in preview
 // Make the preview a strict size and make it sticky so it stays as you scroll the length of the editor
 
 
