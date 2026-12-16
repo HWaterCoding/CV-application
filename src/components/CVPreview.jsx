@@ -41,13 +41,16 @@ export default function CVPreview({ personalInfo, educationInfo, workInfo, about
                         </div>
 
                         <ul className="responsibilities-list">
-                            {info.responsibilities.split("\n")
+                            {info.responsibilities
+                                .split("\n")
+                                .map(responsibility => responsibility.trim())
                                 .filter(responsibility => responsibility !== "")
                                 .map((responsibility, index) =>
-                                <li key={index}>
-                                    {responsibility}
-                                </li>
-                            )}
+                                    <li key={index}>
+                                        {responsibility}
+                                    </li>
+                                )
+                            }
                         </ul>
                     </div>
                 )}
