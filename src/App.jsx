@@ -183,7 +183,7 @@ export default function App(){
       </div>
       
       <footer className="footer">
-        <h4>
+        <h4 className="copyright">
           Copyright &copy; HWaterCoding
           <a 
             href="https://github.com/HWaterCoding" 

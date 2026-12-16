@@ -88,7 +88,6 @@ h1, h2, h3, h4, h5, h6 {
   flex: 1;
   gap: 45px;
   color: var(--primary-font-color);
-  flex: 1;
 }
 
 /* Shared styles amongst sections */
@@ -100,6 +99,11 @@ h1, h2, h3, h4, h5, h6 {
   border: 1px solid var(--input-border);
   color: var(--input-font-color);
   border-radius: 5px;
+}
+
+input[type="date"]{
+  color: black;
+  background-color: #fff;
 }
 
 .personal-info label,
@@ -208,6 +212,10 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #fff;
   flex: 1;
   padding: 20px;
+  align-self: flex-start;
+  min-height: 85vh;
+  position: sticky;
+  top: 20px;
 }
 
 /* Personal Info Section */
@@ -241,13 +249,6 @@ h1, h2, h3, h4, h5, h6 {
 
 
 /* Resume Sections (Education/Work) */
-.education-preview{
-
-}
-
-.work-preview{
-  
-}
 
 .entry{
   margin-bottom: 18px;
@@ -266,4 +267,20 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 150px;
   text-align: center;
   color: rgb(238, 236, 203);
+}
+
+.copyright{
+  color: var(--primary-font-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.github-icon{
+  color: #fff;
+}
+
+.github-icon:hover{
+  color: #617ddb;
 }
