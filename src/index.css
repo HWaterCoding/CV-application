@@ -237,6 +237,17 @@ input[type="date"]{
   line-height: 1.5;
 }
 
+.cv-preview.pdf-export {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  position: static;
+  min-height: 0;
+  max-height: none;
+  overflow: visible;
+}
+
+
 /* Personal Info Section */
 .cv-header{
   display: flex;

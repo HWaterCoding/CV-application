@@ -122,7 +122,16 @@ export default function App(){
             quality: 0.98
         },
         html2canvas: {
-            scale: 2
+          scale: 2,
+
+          onclone: (clonedDocument) => {
+              const previews =
+                  clonedDocument.querySelectorAll(".cv-preview");
+
+              previews.forEach(preview => {
+                  preview.classList.add("pdf-export");
+              });
+          }
         },
         jsPDF: {
             unit: "mm",
