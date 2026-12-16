@@ -105,7 +105,7 @@ h1, h2, h3, h4, h5, h6 {
 .personal-info label,
 .education-entry label,
 .work-entry label {
-    font-weight: bold;
+  font-weight: bold;
 }
 
 .personal-info,
@@ -122,13 +122,20 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
 }
 
-.add-button{
+.add-button,
+.download-pdf-btn{
   background-color: rgb(6, 75, 121);
   color: #fff;
   border-radius: 5px;
   padding: 5px;
   border: none;
   margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.add-button:hover,
+.download-pdf-btn:hover{
+  background-color: rgb(17, 103, 160);
 }
 
 .delete-button{

@@ -1,3 +1,6 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
+import { faCirclePlus } from "@fortawesome/free-solid-svg-icons";
+
 import WorkEntry from "./WorkEntry.jsx"
 
 export default function WorkInfo({ workInfo, onChangeWork, onAddWork, onDeleteWork }){
@@ -7,6 +10,7 @@ export default function WorkInfo({ workInfo, onChangeWork, onAddWork, onDeleteWo
                 onClick={onAddWork}
                 className="add-button"
             >
+                <FontAwesomeIcon icon={faCirclePlus} className="add-icon"/>
                 Add Work Experience
             </button>
 

@@ -1,3 +1,6 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
+import { faCirclePlus } from "@fortawesome/free-solid-svg-icons";
+
 import EducationEntry from "./EducationEntry.jsx"
 
 export default function EducationInfo({ educationInfo, onChangeEducation, onAddEducation, onDeleteEducation }){
@@ -7,6 +10,7 @@ export default function EducationInfo({ educationInfo, onChangeEducation, onAddE
                 onClick={onAddEducation}
                 className="add-button"
             >
+                <FontAwesomeIcon icon={faCirclePlus} className="add-icon"/>
                 Add Educational Experience
             </button>
 

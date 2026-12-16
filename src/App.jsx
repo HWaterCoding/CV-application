@@ -146,6 +146,7 @@ export default function App(){
         <button
           type="button"
           onClick={handleDownloadPDF}
+          className="download-pdf-btn"
         >
           <FontAwesomeIcon icon={faDownload} className="download-icon"/>
           Download PDF
