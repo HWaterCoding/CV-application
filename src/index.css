@@ -1,4 +1,4 @@
-:root{
+:root {
   --section-background: rgb(16, 16, 20);
   --section-border: rgb(134, 132, 132);
   --input-color: rgb(0, 0, 0);
@@ -7,7 +7,9 @@
   --input-font-color: #fff;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -20,36 +22,53 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-img, picture, video, canvas, svg {
+img,
+picture,
+video,
+canvas,
+svg {
   display: block;
   max-width: 100%;
 }
 
-input, button, textarea, select {
+input,
+button,
+textarea,
+select {
   font: inherit;
 }
 
-p, h1, h2, h3, h4, h5, h6 {
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   overflow-wrap: break-word;
 }
 
 p {
   text-wrap: pretty;
 }
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   text-wrap: balance;
 }
 
-
 /* Main Page Sections */
 
-#root{
+#root {
   background-color: rgb(18, 19, 20);
   display: flex;
   justify-content: center;
 }
 
-.page-container{
+.page-container {
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -57,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
   padding: 30px;
 }
 
-.header{
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -78,10 +97,9 @@ h1, h2, h3, h4, h5, h6 {
   flex: 1;
 }
 
-
 /* CV Editor */
 
-.cv-editor{
+.cv-editor {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -101,7 +119,7 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 5px;
 }
 
-input[type="date"]{
+input[type="date"] {
   color: black;
   background-color: #fff;
 }
@@ -127,7 +145,7 @@ input[type="date"]{
 }
 
 .add-button,
-.download-pdf-btn{
+.download-pdf-btn {
   background-color: rgb(6, 75, 121);
   color: #fff;
   border-radius: 5px;
@@ -138,53 +156,49 @@ input[type="date"]{
 }
 
 .add-button:hover,
-.download-pdf-btn:hover{
+.download-pdf-btn:hover {
   background-color: rgb(17, 103, 160);
 }
 
-.delete-button{
+.delete-button {
   border: 1px dashed rgb(255, 0, 0);
   background-color: transparent;
   color: rgb(240, 112, 112);
   cursor: pointer;
 }
 
-.delete-button:hover{
+.delete-button:hover {
   background-color: rgb(255, 0, 0);
   color: #fff;
 }
 
-
-
-.entry-inputs{
+.entry-inputs {
   display: flex;
   flex-direction: column;
 }
 
-.dates-div{
+.dates-div {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
   margin: 10px 0px;
 }
 
-.dates-div div{
+.dates-div div {
   display: flex;
   gap: 10px;
 }
 
-
-
 /* Education Section */
 .education-entries,
-.work-entries{
+.work-entries {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
 .education-entry,
-.work-entry{
+.work-entry {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -192,21 +206,15 @@ input[type="date"]{
   padding: 10px;
 }
 
-
-
 /* About Me Section */
-.about-me{
+.about-me {
   display: flex;
   flex-direction: column;
 }
 
-
-
-
-
 /* CV Preview */
 
-.cv-preview{
+.cv-preview {
   border: 30px solid rgb(65, 68, 65);
   border-radius: 20px;
   background-color: #fff;
@@ -247,40 +255,37 @@ input[type="date"]{
   overflow: visible;
 }
 
-
 /* Personal Info Section */
-.cv-header{
+.cv-header {
   display: flex;
   justify-content: space-between;
   padding-bottom: 30px;
 }
 
-.cv-header{
+.cv-header {
   font-size: 1.1rem;
 }
 
-.personal-info-list{
+.personal-info-list {
   text-align: right;
 }
 
-
 /* About Me Section */
-.about-me-preview{
+.about-me-preview {
   margin-bottom: 18px;
 }
 
-
 /* Resume Sections (Education/Work) */
-.entry{
+.entry {
   margin-bottom: 18px;
-} 
+}
 
-.entry-row{
+.entry-row {
   display: flex;
   justify-content: space-between;
 }
 
-.responsibilities-list{
+.responsibilities-list {
   list-style: none;
   padding-left: 30px;
 }
@@ -298,13 +303,13 @@ input[type="date"]{
 
 /* Footer */
 
-.footer{
+.footer {
   margin-top: 150px;
   text-align: center;
   color: rgb(238, 236, 203);
 }
 
-.copyright{
+.copyright {
   color: var(--primary-font-color);
   display: flex;
   justify-content: center;
@@ -312,10 +317,10 @@ input[type="date"]{
   gap: 4px;
 }
 
-.github-icon{
+.github-icon {
   color: #fff;
 }
 
-.github-icon:hover{
+.github-icon:hover {
   color: #617ddb;
 }
