@@ -260,7 +260,6 @@ input[type="date"]{
 
 
 /* Resume Sections (Education/Work) */
-
 .entry{
   margin-bottom: 18px;
 } 
@@ -270,7 +269,21 @@ input[type="date"]{
   justify-content: space-between;
 }
 
+.responsibilities-list{
+  list-style: none;
+  padding-left: 30px;
+}
 
+.responsibilities-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.responsibilities-list li::before {
+  content: "•";
+  flex-shrink: 0;
+}
 
 /* Footer */
 
