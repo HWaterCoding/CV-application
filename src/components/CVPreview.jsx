@@ -11,14 +11,12 @@ export default function CVPreview({ cvRef, personalInfo, educationInfo, workInfo
             </div>
 
             <div className="about-me-preview">
-                <h4>About Me</h4>
-                <hr className="line-break"></hr>
+                <h4 className="cv-section-title">About Me</h4>
                 <p>{aboutMe}</p>
             </div>
 
             <div className="education-preview">
-                <h4>Education</h4>
-                <hr className="line-break"></hr>
+                <h4 className="cv-section-title">Education</h4>
                 {educationInfo.map(info =>
                     <div className="entry" key={info.id}>
                         <div className="entry-row">
@@ -31,8 +29,7 @@ export default function CVPreview({ cvRef, personalInfo, educationInfo, workInfo
             </div>
 
             <div className="work-preview">
-                <h4>Work Experience</h4>
-                <hr className="line-break"></hr>
+                <h4 className="cv-section-title">Work Experience</h4>
                 {workInfo.map(info =>
                     <div className="entry" key={info.id}>
                         <div className="entry-row">
