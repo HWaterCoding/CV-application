@@ -1,5 +1,9 @@
 import { useState, useRef } from "react";
 import html2pdf from "html2pdf.js";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
+import { faDownload } from "@fortawesome/free-solid-svg-icons";
+
 import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx";
 
@@ -143,6 +147,7 @@ export default function App(){
           type="button"
           onClick={handleDownloadPDF}
         >
+          <FontAwesomeIcon icon={faDownload} className="download-icon"/>
           Download PDF
         </button>
       </header>
@@ -177,7 +182,16 @@ export default function App(){
       </div>
       
       <footer className="footer">
-        <h2>placeholder footer</h2>
+        <h4>
+          Copyright &copy; HWaterCoding
+          <a 
+            href="https://github.com/HWaterCoding" 
+            target="_blank"
+            aria-label="GitHub profile"
+          >
+            <FontAwesomeIcon icon={faGithub} className="github-icon"/>
+          </a>
+        </h4>
       </footer>
     </div>
   )
@@ -186,10 +200,4 @@ export default function App(){
 
 
 // Things to do:
-
 // Make the preview a strict size and make it sticky so it stays as you scroll the length of the editor
-
-
-// Extra fun:
-// Look into how to make the Download PDF button work so someone can save a copy of their CV
-// 
