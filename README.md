@@ -1,16 +1,32 @@
-# React + Vite
+# CV Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based CV builder that allows users to create a CV while being shown a live preview of it. You can also download the CV as a PDF file afterwards.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the live application](https://cv-application-chi-ten.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Real-time CV preview
+- Editable personal and contact information
+- Custom About Me section
+- Dynamically add, edit, and remove education entries
+- Dynamically add, edit, and remove work experience entries
+- Automatically formatted responsibility bullet points
+- Sticky CV preview for convenient editing
+- Download completed CV as a PDF
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML
+- CSS
+- JavaScript
+- React
+- html2pdf.js
+- Vite
+- Vercel
+
+## Author
+
+[HWaterCoding](https://github.com/HWaterCoding)
