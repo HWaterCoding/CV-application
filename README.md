@@ -13,7 +13,6 @@ A React-based CV builder that allows users to create a CV while being shown a li
 - Custom About Me section
 - Dynamically add, edit, and remove education entries
 - Dynamically add, edit, and remove work experience entries
-- Automatically formatted responsibility bullet points
 - Sticky CV preview for convenient editing
 - Download completed CV as a PDF
 
