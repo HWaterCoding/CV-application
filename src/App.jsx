@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import html2pdf from "html2pdf.js";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
@@ -8,7 +8,7 @@ import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx";
 
 export default function App() {
-  // PERSONAL INFORMATION SECTION
+  // STATE
   const [personalInfo, setPersonalInfo] = useState({
     firstName: "",
     lastName: "",
@@ -17,6 +17,13 @@ export default function App() {
     address: "",
   });
 
+  const [educationInfo, setEducationInfo] = useState([]);
+  const [workInfo, setWorkInfo] = useState([]);
+  const [aboutMe, setAboutMe] = useState("");
+
+
+
+  // PERSONAL INFORMATION SECTION
   function handlePersonalInfoChange(field, value) {
     setPersonalInfo((previousInfo) => ({
       ...previousInfo,
@@ -24,9 +31,9 @@ export default function App() {
     }));
   }
 
+  
   // EDUCATION EXPERIENCE SECTION
-  const [educationInfo, setEducationInfo] = useState([]);
-
+  // Handle the changing of the input value
   function handleChangeEducationInfo(field, value, id) {
     setEducationInfo((previousInfo) =>
       previousInfo.map((entry) =>
@@ -55,9 +62,9 @@ export default function App() {
     );
   }
 
-  // WORK EXPERIENCE SECTION
-  const [workInfo, setWorkInfo] = useState([]);
 
+  // WORK EXPERIENCE SECTION
+  // Handle the changing of work experience input values
   function handleChangeWorkInfo(field, value, id) {
     setWorkInfo((previousInfo) =>
       previousInfo.map((entry) =>
@@ -88,8 +95,6 @@ export default function App() {
   }
 
   // ABOUT ME SECTION
-  const [aboutMe, setAboutMe] = useState("");
-
   function handleAboutMeChange(value) {
     setAboutMe(value);
   }
