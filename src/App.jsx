@@ -25,31 +25,47 @@ function loadCVData() {
 
 
 export default function App() {
+  // Saved CV info
+  const [initialCV] = useState(loadCVData);
+  
   // STATE
-  const [personalInfo, setPersonalInfo] = useState({
-    firstName: "",
-    lastName: "",
-    phoneNumber: "",
-    email: "",
-    address: "",
-  });
+  const [personalInfo, setPersonalInfo] = useState(
+    initialCV?.personalInfo ?? {
+      firstName: "Billy",
+      lastName: "Bob",
+      phoneNumber: "676-767-6767",
+      email: "BillyBob67@aol.com",
+      address: "6767 Osmanthus Blvd",
+    }
+  );
 
-  const [educationInfo, setEducationInfo] = useState([]);
-  const [workInfo, setWorkInfo] = useState([]);
-  const [aboutMe, setAboutMe] = useState("");
+  const [educationInfo, setEducationInfo] = useState(
+    initialCV?.educationInfo ?? []
+  );
 
+  const [workInfo, setWorkInfo] = useState(
+    initialCV?.workInfo ?? []
+  );
 
-  // Local storage Effect
+  const [aboutMe, setAboutMe] = useState(
+    initialCV?.aboutMe ?? ""
+  );
+
+  // Effect for writing to localStorage
   useEffect(() => {
     const cvData = {
       personalInfo,
       educationInfo,
       workInfo,
-      aboutMe
+      aboutMe,
     };
 
-    localStorage.setItem("cvData", JSON.stringify(cvData));
-  }, [personalInfo, educationInfo, workInfo, aboutMe])
+    try {
+      localStorage.setItem("cvData", JSON.stringify(cvData));
+    } catch (error) {
+      console.error("Failed to save CV data:", error);
+    }
+  }, [personalInfo, educationInfo, workInfo, aboutMe]);
 
 
 
