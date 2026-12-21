@@ -8,6 +8,21 @@ import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx";
 
 
+function loadCVData() {
+  try {
+    const savedCV = localStorage.getItem("cvData");
+
+    if (savedCV === null) {
+      return null;
+    }
+
+    return JSON.parse(savedCV);
+  } catch (error) {
+    console.error("Failed to load CV data:", error);
+    return null;
+  }
+}
+
 
 export default function App() {
   // STATE
