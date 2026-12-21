@@ -7,6 +7,8 @@ import { faDownload } from "@fortawesome/free-solid-svg-icons";
 import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx";
 
+
+
 export default function App() {
   // STATE
   const [personalInfo, setPersonalInfo] = useState({
@@ -20,6 +22,19 @@ export default function App() {
   const [educationInfo, setEducationInfo] = useState([]);
   const [workInfo, setWorkInfo] = useState([]);
   const [aboutMe, setAboutMe] = useState("");
+
+
+  // Local storage Effect
+  useEffect(() => {
+    const cvData = {
+      personalInfo,
+      educationInfo,
+      workInfo,
+      aboutMe
+    };
+
+    localStorage.setItem("cvData", JSON.stringify(cvData));
+  }, [personalInfo, educationInfo, workInfo, aboutMe])
 
 
 
@@ -189,6 +204,3 @@ export default function App() {
     </div>
   );
 }
-
-// Things to do:
-// Make the preview a strict size and make it sticky so it stays as you scroll the length of the editor
