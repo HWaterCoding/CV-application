@@ -7,7 +7,6 @@ import { faDownload } from "@fortawesome/free-solid-svg-icons";
 import CVEditor from "./components/CVEditor.jsx";
 import CVPreview from "./components/CVPreview.jsx";
 
-
 function loadCVData() {
   try {
     const savedCV = localStorage.getItem("cvData");
@@ -23,35 +22,32 @@ function loadCVData() {
   }
 }
 
-
 export default function App() {
   // Saved CV info
   const [initialCV] = useState(loadCVData);
-  
+
   // STATE
   const [personalInfo, setPersonalInfo] = useState(
     initialCV?.personalInfo ?? {
-      firstName: "Billy",
-      lastName: "Bob",
-      phoneNumber: "676-767-6767",
-      email: "BillyBob67@aol.com",
-      address: "6767 Osmanthus Blvd",
-    }
+      firstName: "",
+      lastName: "",
+      phoneNumber: "",
+      email: "",
+      address: "",
+    },
   );
 
   const [educationInfo, setEducationInfo] = useState(
-    initialCV?.educationInfo ?? []
+    initialCV?.educationInfo ?? [],
   );
 
-  const [workInfo, setWorkInfo] = useState(
-    initialCV?.workInfo ?? []
-  );
+  const [workInfo, setWorkInfo] = useState(initialCV?.workInfo ?? []);
 
-  const [aboutMe, setAboutMe] = useState(
-    initialCV?.aboutMe ?? ""
-  );
+  const [aboutMe, setAboutMe] = useState(initialCV?.aboutMe ?? "");
 
-  // Effect for writing to localStorage
+  const cvRef = useRef(null);
+
+  // Synchronize CV state with localStorage
   useEffect(() => {
     const cvData = {
       personalInfo,
@@ -67,8 +63,6 @@ export default function App() {
     }
   }, [personalInfo, educationInfo, workInfo, aboutMe]);
 
-
-
   // PERSONAL INFORMATION SECTION
   function handlePersonalInfoChange(field, value) {
     setPersonalInfo((previousInfo) => ({
@@ -77,7 +71,6 @@ export default function App() {
     }));
   }
 
-  
   // EDUCATION EXPERIENCE SECTION
   // Handle the changing of the input value
   function handleChangeEducationInfo(field, value, id) {
@@ -107,7 +100,6 @@ export default function App() {
       previousInfo.filter((entry) => entry.id !== id),
     );
   }
-
 
   // WORK EXPERIENCE SECTION
   // Handle the changing of work experience input values
@@ -145,9 +137,7 @@ export default function App() {
     setAboutMe(value);
   }
 
-  // Downloadable PDF file
-  const cvRef = useRef(null);
-
+  // Convert the CVPreview into a downloadable PDF
   function handleDownloadPDF() {
     const element = cvRef.current;
 
